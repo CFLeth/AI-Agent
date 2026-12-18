@@ -13,4 +13,12 @@ void main() {
 
     IO.println("Borrow after return = " + book.borrow());
     IO.println("isBorrowed() = " + book.isBorrowed());
+
+    IO.println("");
+    IO.println("--- NEW TEST WITH returnBook---");
+
+    IO.println("returnBook() = " + book.returnBook());
+    IO.println("isBorrowed() = " + book.isBorrowed());
+    IO.println("returnBook() again = " + book.returnBook());
+    IO.println("isBorrowed() = " + book.isBorrowed());
 }
